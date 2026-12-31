@@ -13,7 +13,7 @@ Santa, a Korean test-prep app, loses about a fifth of its new learners at questi
 - Four new payment items were first bought that same day. Payments were at their highest, so a revenue chart would have hidden the problem.
 - Starts also fell around 21 June, but sign-ups more than doubled that week and the number of people starting doubled with them. That looks like a campaign bringing in different people.
 
-The page has an explorer where you can compare any two periods on five measures.
+The [full report](https://wrong-leak.vercel.app/report.html) has an explorer where you can compare any two periods on five measures.
 
 **What I would do:** leave question 6 alone, test sending new learners straight into a first question, and add an alert on daily starts. The one-page version is in [MEMO.md](MEMO.md).
 

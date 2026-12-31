@@ -1,4 +1,4 @@
-"""Writes docs/data.js from the outputs and copies the page."""
+"""Writes docs/data.js from the outputs and copies the pages."""
 import json
 import pandas as pd
 
@@ -11,3 +11,4 @@ data.pop("wall", None)
 data["july"] = [[r[0], 0, r[2]] for r in data["july"]]
 open("docs/data.js", "w").write("const DAILY='" + ";".join(rows) + "';\nconst SUMMARY=" + json.dumps(data, separators=(",", ":")) + ";\n")
 open("docs/index.html", "w").write(open("src/page.html").read())
+open("docs/report.html", "w").write(open("src/report.html").read())

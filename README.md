@@ -1,6 +1,6 @@
 # The wrong leak
 
-[![Wrong leak, boss!](images/cover-2026.jpg)](https://wrong-leak.vercel.app)
+[![A clay pot with a taped crack at the top while water pours from a big hole below](images/cover-still.jpg)](https://wrong-leak.vercel.app)
 
 ![Share of new learners who start practising, with the July 2019 drop](images/screenshot.png)
 

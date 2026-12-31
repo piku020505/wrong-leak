@@ -1,6 +1,6 @@
 # The wrong leak
 
-[![A clay pot with a taped crack at the top while water pours from a big hole below](images/cover-still.jpg)](https://wrong-leak.vercel.app)
+[![A garden hose coiled into the 6 of Q6 with one small drip, while another hose bursts beside it](images/cover-2027.jpg)](https://wrong-leak.vercel.app)
 
 ![Share of new learners who start practising, with the July 2019 drop](images/screenshot.png)
 

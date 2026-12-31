@@ -1,6 +1,6 @@
 # The wrong leak
 
-[![You're fixing the wrong leak](images/cover.jpg)](https://wrong-leak.vercel.app)
+[![Wrong leak, boss!](images/cover.jpg)](https://wrong-leak.vercel.app)
 
 ![Share of new learners who start practising, with the July 2019 drop](images/screenshot.png)
 
